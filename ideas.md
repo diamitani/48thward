@@ -1,0 +1,7 @@
+- 2 by 2
+- ask people in buildings if they want to sign up - entry
+- reach out to loyola college democrats
+- give everyone business cards
+- centralized emails
+- once a week/month events
+- building canvassing - lobby/party room
