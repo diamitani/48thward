@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Your 48 — Hyper-local civic engagement for Chicago's 48th Ward. Find officials, track legislation, discover events, and access benefits in Andersonville, Edgewater, and Uptown." />
+  <title>Your 48 — Chicago's 48th Ward</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+<!-- ================================================================
+  NAV
+================================================================ -->
+<nav class="nav" id="nav">
+  <div class="container nav__inner">
+    <a href="#" class="nav__logo">
+      <svg class="logo-pie" width="30" height="30" viewBox="0 0 30 30" fill="none">
+        <circle cx="15" cy="15" r="14" stroke="#F97316" stroke-width="1.5" fill="none"/>
+        <path d="M15 15 L15 1.5 A13.5 13.5 0 0 1 27.2 21 Z" fill="#F97316"/>
+        <path d="M15 15 L27.2 21 A13.5 13.5 0 0 1 5.5 26.2 Z" fill="#22C55E"/>
+        <path d="M15 15 L5.5 26.2 A13.5 13.5 0 0 1 15 1.5 Z" fill="#6366F1"/>
+        <circle cx="15" cy="15" r="5" fill="#080E1A"/>
+      </svg>
+      <span class="logo-name">your<strong>48</strong></span>
+      <span class="logo-tag">Chicago</span>
+    </a>
+    <ul class="nav__links" id="navLinks">
+      <li><a href="#officials" class="nav__link">Officials</a></li>
+      <li><a href="#legislation" class="nav__link">Legislation</a></li>
+      <li><a href="#events" class="nav__link">Events</a></li>
+      <li><a href="#benefits" class="nav__link">Benefits</a></li>
+      <li><a href="#agencies" class="nav__link">Agencies</a></li>
+    </ul>
+    <div class="nav__right">
+      <a href="#ask" class="btn btn--primary btn--sm">Get Involved</a>
+      <button class="nav__burger" id="burger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</nav>
+
+<!-- ================================================================
+  HERO
+================================================================ -->
+<section class="hero">
+  <div class="hero__bg-grid"></div>
+  <div class="container hero__layout">
+    <div class="hero__copy">
+      <div class="hero__neighborhoods">
+        <span class="pulse-dot"></span>
+        Andersonville &nbsp;·&nbsp; Edgewater &nbsp;·&nbsp; Uptown
+      </div>
+      <h1 class="hero__h1">
+        Your Ward.<br />
+        <span class="text-gradient">Your Voice.</span>
+      </h1>
+      <p class="hero__sub">
+        Everything happening in Chicago's 48th Ward — officials, legislation, events, and benefits — organized and built for residents like you.
+      </p>
+      <div class="hero__btns">
+        <a href="#modules" class="btn btn--primary btn--lg">Explore Your Ward</a>
+        <a href="#ask" class="btn btn--ghost btn--lg">
+          Ask Your District
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        </a>
+      </div>
+    </div>
+    <div class="hero__visual" aria-hidden="true">
+      <div class="pie-wrap">
+        <svg viewBox="0 0 360 360" width="360" height="360" class="pie-svg">
+          <defs>
+            <filter id="glow" x="-30%" y="-30%" width="160%" height="160%">
+              <feGaussianBlur stdDeviation="6" result="blur"/>
+              <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+            </filter>
+          </defs>
+          <circle cx="180" cy="180" r="158" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="1"/>
+          <path d="M180 180 L180 22 A158 158 0 0 1 318 257 Z" fill="#F97316" opacity="0.88" filter="url(#glow)"/>
+          <path d="M180 180 L318 257 A158 158 0 0 1 73 323 Z" fill="#22C55E" opacity="0.82"/>
+          <path d="M180 180 L73 323 A158 158 0 0 1 180 22 Z" fill="#6366F1" opacity="0.76"/>
+          <circle cx="180" cy="180" r="88" fill="#080E1A"/>
+          <text x="180" y="172" text-anchor="middle" fill="#F1F5F9" font-family="Inter,sans-serif" font-size="38" font-weight="900" letter-spacing="-1">48</text>
+          <text x="180" y="195" text-anchor="middle" fill="#94A3B8" font-family="Inter,sans-serif" font-size="11" font-weight="600" letter-spacing="3">WARD</text>
+          <text x="258" y="95" text-anchor="middle" fill="#FB923C" font-family="Inter,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">ORGANIZE</text>
+          <text x="302" y="300" text-anchor="middle" fill="#4ADE80" font-family="Inter,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">LEARN</text>
+          <text x="68" y="278" text-anchor="middle" fill="#A5B4FC" font-family="Inter,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">ACT</text>
+        </svg>
+        <div class="pie-glow"></div>
+      </div>
+    </div>
+  </div>
+  <div class="hero__stats-bar">
+    <div class="container">
+      <div class="stats-row">
+        <div class="stat"><span class="stat__num">3</span><span class="stat__lbl">Neighborhoods</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat__num">280+</span><span class="stat__lbl">Pieces of Legislation</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat__num">50K+</span><span class="stat__lbl">Ward Residents</span></div>
+        <div class="stat-div"></div>
+        <div class="stat"><span class="stat__num">10</span><span class="stat__lbl">Civic Modules</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+  PILLARS: ORGANIZE / LEARN / ACT
+================================================================ -->
+<section class="section pillars" id="pillars">
+  <div class="container">
+    <div class="section-hd">
+      <span class="section-tag">What Your 48 Does</span>
+      <h2>From awareness to action</h2>
+      <p>Three pathways that move residents from passive observers to active participants in their community.</p>
+    </div>
+    <div class="pillars__grid">
+      <div class="pillar pillar--orange">
+        <div class="pillar__icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </div>
+        <h3>Organize</h3>
+        <p>Coordinate with neighbors, officials, and agencies to drive real change at the block, ward, and district level.</p>
+        <ul>
+          <li>Community groups &amp; forums</li>
+          <li>Local event discovery &amp; posting</li>
+          <li>Volunteer with officials &amp; agencies</li>
+        </ul>
+      </div>
+      <div class="pillar pillar--green">
+        <div class="pillar__icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+        </div>
+        <h3>Learn</h3>
+        <p>Transform government complexity into clear, actionable information tailored to your situation and location.</p>
+        <ul>
+          <li>Political reps &amp; agency profiles</li>
+          <li>Grants, funding &amp; opportunities</li>
+          <li>Laws, rights &amp; decision-making</li>
+        </ul>
+      </div>
+      <div class="pillar pillar--indigo">
+        <div class="pillar__icon">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="22 12 18 12 15 21 9 3 6 12 2 12"/></svg>
+        </div>
+        <h3>Act</h3>
+        <p>Move from awareness to engagement — register voters, prepare for elections, and build a path toward running for office.</p>
+        <ul>
+          <li>Voter registration assistance</li>
+          <li>Voting prep: issues, locations, transport</li>
+          <li>Non-partisan civic activation network</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+  YOUR REPRESENTATIVE
+================================================================ -->
+<section class="section officials-sec" id="officials">
+  <div class="container">
+    <div class="section-hd">
+      <span class="section-tag">Your Officials</span>
+      <h2>Who represents you</h2>
+      <p>Your elected officials and the people working on your behalf in Chicago's 48th Ward.</p>
+    </div>
+
+    <!-- Primary rep card -->
+    <div class="rep-card">
+      <div class="rep-card__left">
+        <div class="rep-avatar">
+          <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </div>
+        <span class="rep-badge">Alderperson · 48th Ward</span>
+        <div class="rep-highlights">
+          <div class="rep-hl">
+            <strong>280+</strong>
+            <span>Legislation pieces</span>
+          </div>
+          <div class="rep-hl">
+            <strong>2023</strong>
+            <span>Elected</span>
+          </div>
+          <div class="rep-hl">
+            <strong>#1</strong>
+            <span>First Filipina on City Council</span>
+          </div>
+        </div>
+        <div class="rep-contacts">
+          <a href="tel:7737845277" class="contact-chip">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 12 19.79 19.79 0 0 1 1.61 3.4 2 2 0 0 1 3.6 1.22h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L7.91 8.96a16 16 0 0 0 6.13 6.13l.95-.95a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            773-784-5277
+          </a>
+          <a href="mailto:info@the48thward.org" class="contact-chip">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            info@the48thward.org
+          </a>
+          <a href="https://the48thward.org" target="_blank" rel="noopener" class="contact-chip">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+            the48thward.org
+          </a>
+        </div>
+      </div>
+      <div class="rep-card__right">
+        <div class="rep-name-row">
+          <h3>Leni Manaa-Hoppenworth</h3>
+          <span class="rep-tenure">In office since May 2023</span>
+        </div>
+        <p class="rep-title">Alderwoman, 48th Ward · Chicago City Council</p>
+        <p class="rep-bio">The first Filipina to serve on the Chicago City Council, Leni Manaa-Hoppenworth is a progressive Democrat, longtime Andersonville small-business owner, and community organizer. She has sponsored or co-sponsored over 280 pieces of legislation — including landmark housing and public safety reforms.</p>
+        <div class="rep-issues">
+          <h4>Key Issues</h4>
+          <div class="issue-tags">
+            <span>Affordable Housing</span>
+            <span>Public Safety</span>
+            <span>Tenant Rights</span>
+            <span>Climate &amp; Environment</span>
+            <span>Mental Health</span>
+            <span>LGBTQ+ Rights</span>
+            <span>Immigrant Rights</span>
+            <span>Ethics Reform</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Secondary officials grid -->
+    <div class="officials-grid">
+      <div class="official-card">
+        <span class="official-icon">🏛️</span>
+        <div>
+          <h4>Mayor of Chicago</h4>
+          <p>Brandon Johnson</p>
+          <a href="https://www.chicago.gov/city/en/depts/mayor.html" target="_blank" rel="noopener">Office info →</a>
+        </div>
+      </div>
+      <div class="official-card">
+        <span class="official-icon">🗳️</span>
+        <div>
+          <h4>Cook County Commissioner</h4>
+          <p>Josina Morita (District 9)</p>
+          <a href="https://www.cookcountyil.gov/agency/board-commissioners" target="_blank" rel="noopener">Office info →</a>
+        </div>
+      </div>
+      <div class="official-card">
+        <span class="official-icon">🇺🇸</span>
+        <div>
+          <h4>IL State Representative</h4>
+          <p>Districts 14, 15 &amp; 16</p>
+          <a href="https://www.ilga.gov/house/" target="_blank" rel="noopener">Find your rep →</a>
+        </div>
+      </div>
+      <div class="official-card">
+        <span class="official-icon">⚖️</span>
+        <div>
+          <h4>IL State Senator</h4>
+          <p>Districts 7 &amp; 8</p>
+          <a href="https://www.ilga.gov/senate/" target="_blank" rel="noopener">Find your senator →</a>
+        </div>
+      </div>
+      <div class="official-card">
+        <span class="official-icon">🗺️</span>
+        <div>
+          <h4>US Representative</h4>
+          <p>IL-5 (Mike Quigley)</p>
+          <a href="https://quigley.house.gov" target="_blank" rel="noopener">Office info →</a>
+        </div>
+      </div>
+      <div class="official-card">
+        <span class="official-icon">🏫</span>
+        <div>
+          <h4>Board of Education</h4>
+          <p>Chicago Public Schools</p>
+          <a href="https://www.cps.edu/about/board-of-education/" target="_blank" rel="noopener">Board info →</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+  CIVIC MODULES (10)
+================================================================ -->
+<section class="section modules-sec" id="modules">
+  <div class="container">
+    <div class="section-hd">
+      <span class="section-tag">Civic Modules</span>
+      <h2>Everything in one place</h2>
+      <p>Ten tools to discover, engage, and participate in your community — all organized for the 48th Ward.</p>
+    </div>
+    <div class="modules-grid">
+      <div class="module-card module-card--live">
+        <span class="mod-badge">Live</span>
+        <div class="mod-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <h3>Events</h3>
+        <p>Town halls, ward nights, community meetings, and civic events near you.</p>
+        <a href="#events" class="mod-link">Browse Events →</a>
+      </div>
+      <div class="module-card module-card--live">
+        <span class="mod-badge">Live</span>
+        <div class="mod-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+        </div>
+        <h3>Legislation</h3>
+        <p>Active and pending legislation from your ward and the Chicago City Council.</p>
+        <a href="#legislation" class="mod-link">View Legislation →</a>
+      </div>
+      <div class="module-card module-card--live">
+        <span class="mod-badge">Live</span>
+        <div class="mod-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3>Benefits</h3>
+        <p>Government programs and financial assistance you may qualify for.</p>
+        <a href="#benefits" class="mod-link">Find Benefits →</a>
+      </div>
+      <div class="module-card module-card--live">
+        <span class="mod-badge">Live</span>
+        <div class="mod-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <h3>Agencies</h3>
+        <p>Find the right Chicago city department for your specific request.</p>
+        <a href="#agencies" class="mod-link">Find an Agency →</a>
+      </div>
+      <div class="module-card">
+        <span class="mod-badge mod-badge--soon">Soon</span>
+        <div class="mod-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+        </div>
+        <h3>Deadlines</h3>
+        <p>Important civic timelines — filings, applications, and critical dates.</p>
+      </div>
+      <div class="module-card">
+        <span class="mod-badge mod-badge--soon">Soon</span>
+        <div class="mod-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </div>
+        <h3>Volunteer</h3>
+        <p>Connect with ward offices and nonprofits seeking civic volunteers.</p>
+      </div>
+      <div class="module-card">
+        <span class="mod-badge mod-badge--soon">Soon</span>
+        <div class="mod-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="12" y1="1" x2="12" y2="23"/><path d="M17 5H9.5a3.5 3.5 0 0 0 0 7h5a3.5 3.5 0 0 1 0 7H6"/></svg>
+        </div>
+        <h3>Grants</h3>
+        <p>Funding and grant opportunities for community projects and initiatives.</p>
+      </div>
+      <div class="module-card">
+        <span class="mod-badge mod-badge--soon">Soon</span>
+        <div class="mod-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>
+        </div>
+        <h3>Resources</h3>
+        <p>Accessibility info, support systems, and city service guides.</p>
+      </div>
+      <div class="module-card">
+        <span class="mod-badge mod-badge--soon">Soon</span>
+        <div class="mod-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+        </div>
+        <h3>Polls</h3>
+        <p>Local polls, referendums, and voting logistics near you.</p>
+      </div>
+      <div class="module-card">
+        <span class="mod-badge mod-badge--soon">Soon</span>
+        <div class="mod-icon">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M16 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="8.5" cy="7" r="4"/><polyline points="17 11 19 13 23 9"/></svg>
+        </div>
+        <h3>Candidates</h3>
+        <p>Local candidate profiles and platforms ahead of elections.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+  LEGISLATION
+================================================================ -->
+<section class="section leg-sec" id="legislation">
+  <div class="container">
+    <div class="section-hd">
+      <span class="section-tag">Active Legislation</span>
+      <h2>Laws being made for you</h2>
+      <p>Key legislation from the 48th Ward and Chicago City Council that affects your daily life.</p>
+    </div>
+    <div class="leg-grid">
+      <div class="leg-card">
+        <div class="leg-status leg-status--passed">
+          <span class="status-pip"></span>Passed
+        </div>
+        <span class="leg-cat">Housing</span>
+        <h3>Green Social Housing Ordinance</h3>
+        <p>Creates the Community Investment Trust — a new financial tool for building permanently affordable housing in Chicago. Led by Alderwoman Manaa-Hoppenworth.</p>
+        <div class="leg-footer">
+          <span>Sponsor: Manaa-Hoppenworth</span>
+        </div>
+      </div>
+      <div class="leg-card">
+        <div class="leg-status leg-status--passed">
+          <span class="status-pip"></span>Passed
+        </div>
+        <span class="leg-cat">Public Safety</span>
+        <h3>Empowering Communities for Public Safety (ECPS)</h3>
+        <p>Created Chicago's first Police District Councils — giving residents a direct, structured voice in how their neighborhoods are policed. Co-sponsored by Manaa-Hoppenworth.</p>
+        <div class="leg-footer">
+          <span>Co-Sponsor</span>
+        </div>
+      </div>
+      <div class="leg-card">
+        <div class="leg-status leg-status--active">
+          <span class="status-pip"></span>In Progress
+        </div>
+        <span class="leg-cat">Land Use</span>
+        <h3>Broadway Land Use Framework Plan</h3>
+        <p>A comprehensive land use plan for Broadway Ave between Devon and Montrose — covering Edgewater and Uptown across the 46th, 47th, and 48th Wards. Public comment open.</p>
+        <div class="leg-footer">
+          <span>Multi-ward initiative</span>
+        </div>
+      </div>
+      <div class="leg-card">
+        <div class="leg-status leg-status--passed">
+          <span class="status-pip"></span>Passed
+        </div>
+        <span class="leg-cat">Public Safety</span>
+        <h3>Peace Book Ordinance</h3>
+        <p>Redirects city resources toward violence prevention, mental health, and community-based intervention programs rather than purely punitive approaches.</p>
+        <div class="leg-footer">
+          <span>Co-Sponsor</span>
+        </div>
+      </div>
+    </div>
+    <div class="section-cta">
+      <a href="https://chicago.councilmatic.org/person/manaa-hoppenworth-leni-4b8ecbaaebbc/" target="_blank" rel="noopener" class="btn btn--outline">View All Legislation →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+  EVENTS
+================================================================ -->
+<section class="section events-sec" id="events">
+  <div class="container">
+    <div class="section-hd">
+      <span class="section-tag">Events</span>
+      <h2>What's happening near you</h2>
+      <p>Upcoming ward nights, town halls, and community meetings in the 48th Ward.</p>
+    </div>
+    <div class="events-grid">
+      <div class="event-card">
+        <div class="event-date">
+          <span class="event-date__mo">OCT</span>
+          <span class="event-date__dy">15</span>
+        </div>
+        <div class="event-body">
+          <span class="event-type">Ward Night</span>
+          <h3>48th Ward Night — Andersonville</h3>
+          <p>Monthly constituent services drop-in with the alderwoman's office. Bring your questions, service requests, or concerns.</p>
+          <div class="event-meta">
+            <span>📍 48th Ward Office, Andersonville</span>
+            <span>🕕 6:00 PM – 8:00 PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-date">
+          <span class="event-date__mo">OCT</span>
+          <span class="event-date__dy">22</span>
+        </div>
+        <div class="event-body">
+          <span class="event-type">Public Comment</span>
+          <h3>Broadway Land Use Framework — Open Comment Session</h3>
+          <p>Share your input on the proposed land use plan for the Broadway corridor. All 48th Ward residents encouraged to attend.</p>
+          <div class="event-meta">
+            <span>📍 Edgewater Community Council</span>
+            <span>🕖 7:00 PM – 9:00 PM</span>
+          </div>
+        </div>
+      </div>
+      <div class="event-card">
+        <div class="event-date">
+          <span class="event-date__mo">NOV</span>
+          <span class="event-date__dy">5</span>
+        </div>
+        <div class="event-body">
+          <span class="event-type">City Council</span>
+          <h3>Chicago City Council Full Council Meeting</h3>
+          <p>Monthly Chicago City Council meeting. Public may register to comment on agenda items. Watch live or attend in person.</p>
+          <div class="event-meta">
+            <span>📍 City Hall, 121 N LaSalle St</span>
+            <span>🕙 10:00 AM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="section-cta">
+      <a href="https://the48thward.org" target="_blank" rel="noopener" class="btn btn--outline">View All Events →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+  BENEFITS
+================================================================ -->
+<section class="section benefits-sec" id="benefits">
+  <div class="container">
+    <div class="section-hd">
+      <span class="section-tag">Benefits &amp; Programs</span>
+      <h2>Resources available to you</h2>
+      <p>Government programs, financial assistance, and city services for 48th Ward residents.</p>
+    </div>
+    <div class="benefits-grid">
+      <div class="benefit-card">
+        <span class="benefit-icon">🏠</span>
+        <h3>Chicago Affordable Housing</h3>
+        <p>Rental assistance, homeowner repair grants, and affordable housing vouchers for eligible residents.</p>
+        <div class="benefit-tags"><span>Housing</span><span>Income-based</span></div>
+        <a href="https://www.chicago.gov/city/en/depts/doh.html" target="_blank" rel="noopener">Learn more →</a>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🍎</span>
+        <h3>SNAP Benefits</h3>
+        <p>Supplemental Nutrition Assistance for qualifying households in Illinois (federally funded).</p>
+        <div class="benefit-tags"><span>Food</span><span>Federal</span></div>
+        <a href="https://www.dhs.state.il.us/page.aspx?item=30357" target="_blank" rel="noopener">Learn more →</a>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🏥</span>
+        <h3>Medicaid / AllKids</h3>
+        <p>Illinois health coverage for low-income adults, children, families, and people with disabilities.</p>
+        <div class="benefit-tags"><span>Healthcare</span><span>State + Federal</span></div>
+        <a href="https://www.illinois.gov/services/service.medicaid.html" target="_blank" rel="noopener">Learn more →</a>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🪪</span>
+        <h3>CityKey ID</h3>
+        <p>Chicago's municipal ID — accepted as valid ID citywide and provides cultural institution discounts.</p>
+        <div class="benefit-tags"><span>ID</span><span>City of Chicago</span></div>
+        <a href="https://www.chicago.gov/city/en/depts/bacp/supp_info/citykey.html" target="_blank" rel="noopener">Learn more →</a>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">⚡</span>
+        <h3>LIHEAP Energy Assistance</h3>
+        <p>Low-income home energy assistance and utility bill relief for eligible Illinois households.</p>
+        <div class="benefit-tags"><span>Utilities</span><span>State + Federal</span></div>
+        <a href="https://www.dhs.state.il.us/page.aspx?item=31245" target="_blank" rel="noopener">Learn more →</a>
+      </div>
+      <div class="benefit-card">
+        <span class="benefit-icon">🎓</span>
+        <h3>Chicago Workforce Programs</h3>
+        <p>Job training, career coaching, and workforce development through the City of Chicago.</p>
+        <div class="benefit-tags"><span>Jobs</span><span>City of Chicago</span></div>
+        <a href="https://www.chicago.gov/city/en/depts/mayor/supp_info/workforce-development.html" target="_blank" rel="noopener">Learn more →</a>
+      </div>
+    </div>
+    <div class="section-cta">
+      <a href="https://www.chicago.gov" target="_blank" rel="noopener" class="btn btn--outline">Find More Benefits →</a>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+  AGENCIES
+================================================================ -->
+<section class="section agencies-sec" id="agencies">
+  <div class="container">
+    <div class="section-hd">
+      <span class="section-tag">City Agencies</span>
+      <h2>Find the right department</h2>
+      <p>Key Chicago city departments serving 48th Ward residents.</p>
+    </div>
+    <div class="agencies-grid">
+      <a href="https://www.chicago.gov/city/en/depts/cdph.html" target="_blank" rel="noopener" class="agency-card">
+        <span class="agency-abbr">CDPH</span>
+        <div class="agency-body">
+          <h4>Public Health</h4>
+          <p>Health programs, clinics, mental health services</p>
+        </div>
+        <svg class="agency-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="https://www.chicago.gov/city/en/depts/cdot.html" target="_blank" rel="noopener" class="agency-card">
+        <span class="agency-abbr">CDOT</span>
+        <div class="agency-body">
+          <h4>Transportation</h4>
+          <p>Streets, sidewalks, traffic signals, bike lanes</p>
+        </div>
+        <svg class="agency-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="https://www.chicago.gov/city/en/depts/doh.html" target="_blank" rel="noopener" class="agency-card">
+        <span class="agency-abbr">DOH</span>
+        <div class="agency-body">
+          <h4>Housing</h4>
+          <p>Affordable housing, tenant rights, rental assistance</p>
+        </div>
+        <svg class="agency-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="https://www.cps.edu" target="_blank" rel="noopener" class="agency-card">
+        <span class="agency-abbr">CPS</span>
+        <div class="agency-body">
+          <h4>Chicago Public Schools</h4>
+          <p>K-12 education, enrollment, school resources</p>
+        </div>
+        <svg class="agency-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="https://www.transitchicago.com" target="_blank" rel="noopener" class="agency-card">
+        <span class="agency-abbr">CTA</span>
+        <div class="agency-body">
+          <h4>Transit Authority</h4>
+          <p>Bus, L train, reduced fares, trip planning</p>
+        </div>
+        <svg class="agency-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="https://www.chicago.gov/city/en/depts/bldgs.html" target="_blank" rel="noopener" class="agency-card">
+        <span class="agency-abbr">DOB</span>
+        <div class="agency-body">
+          <h4>Buildings</h4>
+          <p>Permits, inspections, code violations</p>
+        </div>
+        <svg class="agency-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="https://www.chicago.gov/city/en/depts/streets.html" target="_blank" rel="noopener" class="agency-card">
+        <span class="agency-abbr">DSS</span>
+        <div class="agency-body">
+          <h4>Streets &amp; Sanitation</h4>
+          <p>Garbage, recycling, street cleaning, graffiti</p>
+        </div>
+        <svg class="agency-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+      <a href="https://chicagoelections.gov" target="_blank" rel="noopener" class="agency-card">
+        <span class="agency-abbr">CBOE</span>
+        <div class="agency-body">
+          <h4>Board of Elections</h4>
+          <p>Voter registration, polling places, election info</p>
+        </div>
+        <svg class="agency-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+  ASK YOUR DISTRICT
+================================================================ -->
+<section class="section ask-sec" id="ask">
+  <div class="container">
+    <div class="ask-layout">
+      <div class="ask-copy">
+        <span class="section-tag">Ask Your District</span>
+        <h2>Get instant civic answers</h2>
+        <p>Ask anything about your ward — find the right agency, understand a law, locate a benefit, or get connected to the right person.</p>
+        <ul class="ask-examples">
+          <li><span>"</span>How do I report a pothole on my street?<span>"</span></li>
+          <li><span>"</span>What affordable housing programs am I eligible for?<span>"</span></li>
+          <li><span>"</span>When is the next ward night in Andersonville?<span>"</span></li>
+          <li><span>"</span>How do I register to vote in Chicago?<span>"</span></li>
+          <li><span>"</span>What is the Green Social Housing Ordinance?<span>"</span></li>
+        </ul>
+      </div>
+      <div class="ask-widget">
+        <div class="chat-card">
+          <div class="chat-header">
+            <div class="chat-logo">
+              <svg width="18" height="18" viewBox="0 0 30 30" fill="none">
+                <circle cx="15" cy="15" r="14" stroke="#F97316" stroke-width="1.5" fill="none"/>
+                <path d="M15 15 L15 1.5 A13.5 13.5 0 0 1 27.2 21 Z" fill="#F97316"/>
+                <path d="M15 15 L27.2 21 A13.5 13.5 0 0 1 5.5 26.2 Z" fill="#22C55E"/>
+                <path d="M15 15 L5.5 26.2 A13.5 13.5 0 0 1 15 1.5 Z" fill="#6366F1"/>
+                <circle cx="15" cy="15" r="5" fill="#080E1A"/>
+              </svg>
+              your<strong>48</strong> Assistant
+            </div>
+            <span class="chat-status"><span class="pulse-dot"></span>Coming Soon</span>
+          </div>
+          <div class="chat-messages" id="chatMessages">
+            <div class="chat-msg chat-msg--bot">
+              Hi! I'm your 48th Ward civic assistant. Ask me anything about your ward, officials, benefits, events, or how to get involved.
+            </div>
+          </div>
+          <div class="chat-input-row">
+            <input type="text" id="chatInput" class="chat-input" placeholder="Ask about your ward..." />
+            <button class="chat-send" id="chatSend" aria-label="Send">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================================================================
+  FOOTER
+================================================================ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="#" class="nav__logo footer-logo">
+          <svg class="logo-pie" width="26" height="26" viewBox="0 0 30 30" fill="none">
+            <circle cx="15" cy="15" r="14" stroke="#F97316" stroke-width="1.5" fill="none"/>
+            <path d="M15 15 L15 1.5 A13.5 13.5 0 0 1 27.2 21 Z" fill="#F97316"/>
+            <path d="M15 15 L27.2 21 A13.5 13.5 0 0 1 5.5 26.2 Z" fill="#22C55E"/>
+            <path d="M15 15 L5.5 26.2 A13.5 13.5 0 0 1 15 1.5 Z" fill="#6366F1"/>
+            <circle cx="15" cy="15" r="5" fill="#080E1A"/>
+          </svg>
+          <span class="logo-name">your<strong>48</strong></span>
+        </a>
+        <p>Hyper-local civic engagement for Chicago's 48th Ward. Built to convert passive residents into active participants.</p>
+        <div class="footer-pillars">
+          <span>Organize</span><span>·</span><span>Learn</span><span>·</span><span>Act</span>
+        </div>
+        <p class="footer-powered">Powered by <a href="#" class="footer-civic-pie">Civic Pie</a></p>
+      </div>
+      <div class="footer-cols">
+        <div class="footer-col">
+          <h4>Modules</h4>
+          <ul>
+            <li><a href="#officials">Officials</a></li>
+            <li><a href="#legislation">Legislation</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#benefits">Benefits</a></li>
+            <li><a href="#agencies">Agencies</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>48th Ward Office</h4>
+          <ul>
+            <li><a href="tel:7737845277">773-784-5277</a></li>
+            <li><a href="mailto:info@the48thward.org">info@the48thward.org</a></li>
+            <li><a href="https://the48thward.org" target="_blank" rel="noopener">the48thward.org</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>City Resources</h4>
+          <ul>
+            <li><a href="https://www.chicago.gov" target="_blank" rel="noopener">City of Chicago</a></li>
+            <li><a href="https://chicagoelections.gov" target="_blank" rel="noopener">Board of Elections</a></li>
+            <li><a href="https://chicago.councilmatic.org" target="_blank" rel="noopener">Councilmatic</a></li>
+            <li><a href="https://data.cityofchicago.org" target="_blank" rel="noopener">Chicago Data Portal</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 your48.com — Not affiliated with the City of Chicago or Alderwoman Manaa-Hoppenworth's office. <a href="#">Privacy</a> · <a href="#">Terms</a></p>
+      <span class="footer-version">v1 · Phase 1 MVP</span>
+    </div>
+  </div>
+</footer>
+
+<script src="js/app.js"></script>
+</body>
+</html>
